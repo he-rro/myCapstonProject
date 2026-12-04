@@ -1,5 +1,7 @@
 {
   "homepage": "https://github.com/he-rro/myCapstonProject/"
+  "predeploy": "npm run build",
+"deploy": "gh-pages -d dist"
   "name": "react-app",
   "version": "0.1.0",
   "private": true,
